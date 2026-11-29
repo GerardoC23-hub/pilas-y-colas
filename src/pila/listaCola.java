@@ -6,7 +6,8 @@ package pila;
 
 /**
  *
- * @author gerardo
+ * @author gerardo cruz hernández 
+ *grado: 4 grupo:C
  */
 public class listaCola {
     private int tamanio;
